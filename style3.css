@@ -1,0 +1,17 @@
+body{
+    margin:150px;
+        display:flex;
+        justify-content: center;
+        align-items:center;
+        background-color:blueviolet;
+        flex-direction:column;
+}
+.congrats-box{
+    width: 400px;
+    height: 300px;
+    background: aquamarine;
+    border-radius: 30px;
+    text-align: center;
+    padding-top: 150px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
